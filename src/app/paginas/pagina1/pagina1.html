@@ -1,0 +1,23 @@
+<hr>
+<h2>TO-DO Tareas</h2>
+
+<form (ngSubmit)="agregarTarea()">
+  <label for="tarea">Tarea:</label>
+  <input 
+    type="text" 
+    id="tarea" 
+    name="tarea" 
+    [(ngModel)]="nuevaTarea"
+    placeholder="Escribe una tarea">
+  <br><br>
+  <button type="submit">Agregar Tarea</button>
+</form>
+
+<div>
+  <p>Lista de Tareas:</p>
+  <ul>
+    <li *ngFor="let tarea of tareas; let i = index">
+      {{tarea}}
+    </li>
+  </ul>
+  
